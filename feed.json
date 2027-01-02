@@ -1,0 +1,1086 @@
+{
+ "updated": "2027-01-02T06:31:09.248Z",
+ "goodNews": [
+  {
+   "title": "Domain experts: How industry experience can help you land your dream AI job",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdHBOMVliZkJHWVJYa3BJbmZBNWpQVjBhRXBCOWNqVVdORmh1eXQzdzgzSDZleEdvZ0luQmRybzk0LVV3bWFiYUJtN0VqRm1feGZTdWVLdGFraGVEdk4xYkxtY2NqYWpIMjU2ckF0TV9pNHhacVJMcENoQWJLdkxyTzJwTlZrQdIBiwFBVV95cUxPcFMzVVZGWGphWVEydmVGWVlSekVZLW5kaDhSTXRvZTM3TzFvRnlvYV9Sajc5RFUwUnhkR21oTV9TMHc4QVYzRFFyVXI3QzdKVHZxTE1pOVhvOW9WWEllaU8yd19Ob244T2NOSmdtN1FJb0RwZk15TkNYLXdBV3dxbUowZlVfdm0zUnhR?oc=5",
+   "desc": "",
+   "image": "",
+   "date": "2027-01-02T05:01:01.000Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "Impactsure Technologies Expands into Singapore to Drive Asia-Pacific Growth",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNREx4RlNYbFdUVEpLUmJfNUdjcmRGYnBqbWlfaUp5R2dVRFQ4b0p5aUtqcDFVejBXanBlQlBQbFZXVEkwUDFmRG56eHJQQUdseXJVZFNrTnFoUnhMZExGdTI0b1dDalFTU0NjQlRKUzUzRWVtdmpPb0o0MGZHMW9HSGIzRUtGU3ZSaU9NY1JNSUZoNmpiNTlvb3JHNA?oc=5",
+   "desc": "",
+   "image": "",
+   "date": "2027-01-02T01:38:01.000Z",
+   "source": "https://hrtoday.in/"
+  },
+  {
+   "title": "Mac External GPU Breakthrough: Windfall Open-Source Driver Runs RTX 6000 on M4, AI Inference Nearly 5x Faster",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4zbVowVU5HRHplNkdESWRFQlNiRlY5THpGZlN6Y3ppNmwwakhmeS1xeHJ2SG9JRk5GSkZSZDNqX3BtNmxoZTBWeXVLWFVtdnJvai0wSWFWek1lSENCQjd2ZzU0RElrdTAxNWhxVjZyWnlXd3d0QUE?oc=5",
+   "desc": "",
+   "image": "",
+   "date": "2027-01-01T18:15:00.000Z",
+   "source": "BigGo Finance"
+  },
+  {
+   "title": "Be careful, you cannot trust vibe coded projects even if they are open source",
+   "url": "https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html",
+   "date": "2026-12-29T15:20:13Z",
+   "source": "Hacker News",
+   "extra": "▲ 258",
+   "score": 258
+  },
+  {
+   "title": "Reed CEO Says Graduate Job Listings Fell About 78% in Four Years, From 180,000 to 40,000; AI's Role Unclear",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ncGU3c1ZhNTFJbXFRNDdJYmlTbkQtazg2VGI5ckFCUUVqRWZBZk1taVJuSkpCRTU4eGRueDVSY3JiSDZjVDZrMmIzemdncVc2dUpkRC1PZ3F0LXdRTU1UQ3Y5cw?oc=5",
+   "desc": "",
+   "image": "",
+   "date": "2027-01-01T21:32:00.000Z",
+   "source": "XenoSpectrum"
+  },
+  {
+   "title": "Meta Expands Muse AI Agent To India After EU Rollout — Targets Market With Over 500M WhatsApp Users",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxORkoydFNIZV9JdW1yMlRKakxkUWpoczlFakdJejdURzhXcXd1R1JNQ2JnTjNmNFFMRmQxTFA4akhQVzJCSWtOeVZFVjJ3a3NxeTBrcEF6RHZrQ29RYjFXWmp4V3ZSaFBaMDFJaExHVklfelM2dGdLdHFMaE9Rd2VPRXl0MWNVRkV1b3J3RnMwa19pTFRIU0JQYnF6a25KaFctOFVHeTVPakFPRDVVdVkyRFdEeUhJOXhvYzhDX2VQVUlDS2F1OTJLZkdfcmVqaHdyWWFPMGdyRXBBeU00RDRyWkVXcU4xSjZ4TTRJb3k0Snladkc2amc?oc=5",
+   "desc": "",
+   "image": "",
+   "date": "2027-01-01T09:55:39.000Z",
+   "source": "Stocktwits"
+  },
+  {
+   "title": "Micron Surged 139% in 2026 as AI Demand Delivered Record Revenue and Sold Out Its High-Bandwidth Memory for 2027",
+   "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNRThXYXNEejFvcDRCMlhXbml3SGdsNVNkMHVvSGdHbTB3RElwSGRFcm9qbVZBRmlHWE5ZaEFrZ0VCdno5d2FfTURNdzM1dkFjbHpNR2Y5blFCdVY3Q3EzSWxGU2YyRnRfMFJsRmtsRlk1aE9uZlptU3lwSnNVcGdQLWRNcENMUlNnMVpXRENYNW5ZWUJGaDhvX1lYSERrZ3JpS1JXb2ZDWGoxWUVFN1Bld3BrV09xZHo1S21ySDFGcXBrLXdxNDc2Q1BHbF84R1psODdvMlhScTYwWDJxR09CX3Q1TDFMMUVtSXRRUTNnZjFlN0R3ZmxkSnZVM2JWZk0wUUFxU2VyQ2NfUW01X2dPSnlja0M0YkRhd05WOEt6MA?oc=5",
+   "desc": "",
+   "image": "",
+   "date": "2027-01-01T17:08:12.000Z",
+   "source": "The Globe and Mail"
+  },
+  {
+   "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+   "url": "https://kantiai.com/",
+   "date": "2026-12-29T14:34:56Z",
+   "source": "Hacker News",
+   "extra": "▲ 257",
+   "score": 257
+  },
+  {
+   "title": "Did AI kill tech jobs in 2026? The numbers are in.",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbENZemhET1BBU3VNQ1NCWWxfVHJkZW85cVFpQ3lxc1hOOTlvQVRiMnlya3o4S2hmU2xLbXlpMGdkMzZTRzhMMnVNa1N6emdiRkNLVUV3NUJ5dUhWQmIyXzVpdERiLU0wVzloUVdfZkpha0gwTlYzRkNKdFdDMGlVVFo5TWhvdDJ6X2JpT1NhX0czaUcyMnc?oc=5",
+   "desc": "",
+   "image": "",
+   "date": "2026-12-31T10:00:00.000Z",
+   "source": "Business Insider"
+  },
+  {
+   "title": "HCLTech stock: Swedish vehicle maker expands AI services deal",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVUJuTzlGUlRyY0hnaV9XT2tBU2hab0lHSDVPenU5bTcyZ3F5eFZZeWF3VHkzU3JrOHpGTVBidjBmSnhXVEU3b09wRUR2NlZxRVdDVlMwTjFzcmZkb0ZINy1tMTk1bmpTTkFTZENhZlhRMmhhb3FmcHpBWGFhM05iZFBreXZwVlVWRmw3YnRjaFFwczdPV1A2UGxQNVFzQkRkdmxTNFRDbnhzMlBuRjVJMExwUVNCSHBySGFV?oc=5",
+   "desc": "",
+   "image": "",
+   "date": "2027-01-01T00:06:03.000Z",
+   "source": "AD HOC NEWS"
+  },
+  {
+   "title": "GCCs drive 33.9% of India’s tech job additions as workforce grows 4.3% to 6.3 million - People Matters",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNLVBlYkM0LWRsSFl2VllKelZ5U2pPYWRsaXVXV3NqajRhMHVJX3VaczFYY0gzSi1HMUc5cmRCazNkV3VnU3VudFNWRmtjeGhtUWNLaDBxenJLZXFDOU1MSGpYeEhZRE16ZkY5QmZSTFE0NnJUdXgzclFEWVBLNnRMQjdlMG1kVUdKZkh2b1BuM0N0QzFZMkE2TGhWV01GQTRVRUpJUWtibXlFYjZrak9WZGxsd2RfcjkyU24wZXNqdXNvVkhZUURiNEpyN1oxTzBqLXVTQTFEd2c4YWlkWUJjTzRzakVrc2NSTHc?oc=5",
+   "desc": "",
+   "image": "",
+   "date": "2026-12-31T05:53:30.000Z",
+   "source": "People Matters - HR News"
+  },
+  {
+   "title": "APR Expands Beauty Tech Ecosystem with the Launch of medicube MAXTRI, Its First Energy-Based Medical Aesthetic Device",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNmhobC16eGJxT1Ayc2VGdmtnQ0t1UGd3T1pCX2ZkMGs2MnBQTjR3RjNmUm1RYUxwcVRuR0tQRGVOb0JQZ19rR3FvUFE2QUlhMWJoLUZGU0xNVzJHOWU5X0RIcU5Zbmg4S01nMHluclF6NXV3eUdzQTNhLW1UUGpBNHJkVkEyOWhyWlE?oc=5",
+   "desc": "",
+   "image": "",
+   "date": "2026-12-31T13:00:00.000Z",
+   "source": "Yahoo Finance UK"
+  },
+  {
+   "title": "Weekly Tech Report: Reinforcement Learning Drives Breakthrough in End-to-End Visual Understanding with Generative AI",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5HMnpDTDFPc2pYMzQxZEFJSjRabmN1QzI3VGw4NG4zRDVaZzRhb18taWl1bUxFc1FNano2dVFGcmNGRVZJOC1YdzVueGFUcnAyMXh3SjNqbw?oc=5",
+   "desc": "",
+   "image": "",
+   "date": "2027-01-01T08:07:52.000Z",
+   "source": "Baidu AI Cloud"
+  },
+  {
+   "title": "/visualize (open-source skill to visualize anything)",
+   "url": "https://aaryan1524.github.io/Visualize/",
+   "date": "2026-12-25T21:11:10Z",
+   "source": "Hacker News",
+   "extra": "▲ 90",
+   "score": 90
+  },
+  {
+   "title": "India’s tech hiring to surge in 2027 with 175 new GCCs, 3.6 lakh jobs expected",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNM0JGLVpxYmo4VFNzVWFpRWluZ3FNcV9QaThpVjRtQi1XbWlOWHhkdlc5V3ZYYmlfRk9GbUwtZERjeXl5YUhjQUhWS0VLVlhGdE1kaWhTMEFBa0RWaVJxMzVCWEFaRUkyNHJQV0lZem53WVFOY3psSlR1TUt1aTlSY1lyNmNXbk1qTFZoV00yVWJNOGxkVDNub3pFanIxUWFBTkV4ZQ?oc=5",
+   "desc": "",
+   "image": "",
+   "date": "2026-12-30T11:47:52.000Z",
+   "source": "FlipItMoney"
+  }
+ ],
+ "interviews": [
+  {
+   "title": "2 years, 600 days of coding: How I landed a Google internship at 20",
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNYUtuc0MxeFA0Q29UQzh3cmI4elRwQWFwWG5fYnZyZC1md3Yzb0pEZEU4WlFPdk9Xek14UHJoRHMtdjNrZGM5NHdlT1ZCaHNVQm04OHhTYThPYlJycF83TF9lbXBOSFJPcHZCSFlQZFEyNl9sYmwtQUlaenVsdVZNQkM0bmUzRkRfbnN4eFB6LWZCdWNUc0VBT2hTT1VlSmJGdHUzQTFOY2dUdUl2LU5LaHE3Ulp6SkdjNXd6Rl81U0NkYUIyb3dYQTRPWi1iZURBTm4tNXRGR2dfdlFVbmxoVFRfRnNyU1ZJRzdJblF0bkRzZC1tMWtKZHNkOUQ1ZVhQQU1fM9IBigJBVV95cUxPUFBHSmpvUXQ5Tk5qRTgzdHNlQnBHdmVNaWV4aGdhUms1eFlxRVVEckNOYjAzZHdXb0hpS1c3MlpaaThBWmxIZ2otZE5Iek5ndmNsQkRFdHFYOXlLRUd5dVJxQUJ6cGhoQTZEV3BSTG52MTM3UlRFYUJfSFA3N0NkRkcwYVU1bW41b2hiWG9yWUJiOW9vY2Fsd25iVXluUG4zem45blNJX25aMm55WllLTVktbmdZNEk0TlFheEVUUk1ISkVwNk40cTlsNDIyZV81UzROT1BDeU5XYVRQUVpYeHlYTGRZTUgzUXBMUG43S0FzV1FKUjQyQVhfS1RKNWRydDd5eE1Xdm5SZw?oc=5",
+   "desc": "",
+   "image": "",
+   "date": "2026-11-28T08:00:00.000Z",
+   "source": "India Today",
+   "tag": "Google"
+  },
+  {
+   "title": "How I Got Selected at Amazon Twice: My Complete Experience from OA to Interviews…",
+   "url": "https://medium.com/@jindal_nayan/how-i-got-selected-at-amazon-twice-my-complete-experience-from-oa-to-interviews-04049710c4ea?source=rss------faang-5",
+   "desc": "Continue reading on Medium »",
+   "image": "https://cdn-images-1.medium.com/max/800/0*QZwDKBrQcdX1P74A",
+   "date": "2026-12-16T08:38:55.000Z",
+   "source": "Medium · Nayan Jindal",
+   "tag": "Amazon"
+  },
+  {
+   "title": "Interview experience at Stripe- SDE2(October 2026)",
+   "url": "https://medium.com/@rainishu111/interview-experience-at-stripe-sde2-october-2026-c7923e87b6d4?source=rss------interview_experience-5",
+   "desc": "I interviewed with Stripe in October 2026 for an SDE-2 role after a recruiter reached out to me over email. It&#x2019;s the most interesting&#x2026; Continue reading on Medium »",
+   "image": "https://cdn-images-1.medium.com/max/820/1*OEor2mLfyN3JjvxFOf6bCw.png",
+   "date": "2026-12-27T11:01:51.000Z",
+   "source": "Medium · nishu rai",
+   "tag": "Stripe"
+  },
+  {
+   "title": "How I got the Pokémon 30th Celebration Elite Trainer Box for $59 on Amazon",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQk5VbWNON3E3UGRmTV9KU3NObHlxbm9BVU5uSlZZOWQxem5PSzNrMmFqbmsyUERobGRKUjlOOUNxUWNlOFd0T2F4Tk9zRWx3QTBlcXl1QzNrLTJHUjRtbnJ2ZDZHNjdVM01GRmwwdVU3dEtsOG54MmhfNUp2TDZSNlE0UThaQ2pieF82Yk00Ulo1WENiMVVnSw?oc=5",
+   "desc": "",
+   "image": "",
+   "date": "2026-11-05T08:00:00.000Z",
+   "source": "Reviewed",
+   "tag": "Amazon"
+  },
+  {
+   "title": "How I Landed an Applied Scientist Internship at Amazon: From Amazon ML Summer School to Internship…",
+   "url": "https://medium.com/@rakeshvajrapu/how-i-landed-an-applied-scientist-internship-at-amazon-from-ml-summer-school-to-internship-offer-233848dfc963?source=rss------interview_experience-5",
+   "desc": "My journey from Amazon ML Summer School 2026 to Applied Scientist Intern at Amazon. Continue reading on Medium »",
+   "image": "https://cdn-images-1.medium.com/max/1672/1*US5E0X7UI8cGhgVN1Ayndw.png",
+   "date": "2026-12-27T08:57:57.000Z",
+   "source": "Medium · Rakesh Vajrapu",
+   "tag": "Amazon"
+  }
+ ],
+ "startups": [
+  {
+   "title": "US launches airstrikes on Cuba",
+   "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
+   "date": "2026-12-28T07:39:31Z",
+   "source": "Hacker News",
+   "extra": "▲ 1160",
+   "score": 1160
+  },
+  {
+   "title": "US space strategy opens opportunities for Indian startups, but raises compliance bar",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOLXZKQ3I5MWxtb3oyUG45S3p3VUtpZFQ2ZVFaQjI4ZjRaOE5FdnA1SWxWd0x0TGRVcFI4eWtFMG9sWS1qWEVOZnI0TnBhenFRVkNkUXlmRzFUODJXTm5kVHhVVW02N1Y2U3prQWlfaUxaQUhkekFZejRJU1dQWlRtYVN0bWhJa3ZnQi02TFpGOHhQMFpuLVRSLTlaM2REN09Eb1B1V01iTlVmV0hOT2dqY2FNZ1BiQlk1VDJHMXZMMXJqc2Jac1FKVFlwQ3o2WWcxUGdEbHhUY2FMUG0zR1VMQjZLdWNZd9IB6wFBVV95cUxPamsyMXVSeWprZVhQMnJaLVdiNnpRQ21WV1locmtTRk9UOWZRVldWREhmVmhLY3hnczg5NkhhUFdpVnRaQ21LeGhpaGRjNkFybUZxVk05NjAwNElWUUFWUXJKeElJalJac3Y5bzVONWl2WERBVThPRkJrbktsWWFSUk4wNVhlUmdVcTFQNzFmUl83LUZzRW9mN0I1RGROT09aeGZuZU9xVjJLU0N6RkNJdGZhZmVaaWdLOHYwY0laWDMweU9TN21ORWxGLUNHdlFETG9lXzhNM3VCem9ILVltajdsdWpuYXJNbXkw?oc=5",
+   "desc": "",
+   "image": "",
+   "date": "2027-01-02T00:30:00.000Z",
+   "source": "The Economic Times"
+  },
+  {
+   "title": "Several AI startups and products shut down in 2024",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYzVLcy1lWi1HMW1TU0lxWkVpbnRmdEVVbThWRnZRMEpMS3c1aVpPcE02QXdNZVdKanhMbENTenJCNk9zWTRQM1NuLWVYUUVlOGhfMDdWdzJxbGxvX0xES3BLZGRHLXhFV3dGR0g5Vy1kTVI5VXowNWlveVhMS1JzcV93WEVCQQ?oc=5",
+   "desc": "",
+   "image": "",
+   "date": "2027-01-01T11:15:00.000Z",
+   "source": "TechTimes Vietnam"
+  },
+  {
+   "title": "U.S. has launched military strike on Cuba",
+   "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+   "date": "2026-12-28T09:09:05Z",
+   "source": "Hacker News",
+   "extra": "▲ 900",
+   "score": 900
+  },
+  {
+   "title": "IndiGo Ventures invests in enterprise AI startup NuPlay AI",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdkZIeVpPemZNT3pBSFJmdzg0WjVaUGR5U0drb1lMTkh1bTJxOFNsYkREdDFjd2tYandQS2lMSjZWMTdRMUlTdHY4RHU4SVlWamtiSkMzZE1tTVJVSzBnMm5wWDVVQTBvd0J3SDBQZC1jTE9Cd0pGajFzMk8tUzRjdF94elNUWmFmcW5QM3AtS2s1U0JzM0dtLVVmSF93SHc?oc=5",
+   "desc": "",
+   "image": "",
+   "date": "2027-01-01T11:51:53.000Z",
+   "source": "Whispers in the Corridors"
+  },
+  {
+   "title": "Newmarket resident builds AI startup, looks to recruit local engineering students",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbEtsVzNfblhjMUgzTXVGQTFVa0o0UWt5ZVBpNDJCTzFWWWE4RWRpdC0yb3MyQWJpY3F5dTYtMTEyTi1vaTJRajVaS1BlQThWaGVSdjVIazZyWFI2OWZfTUxncnNyRU1XSzJmb2V4eGFhR1loMFNORmkyLXVVU1p2ckdseVAyNXFEQXZueGQ0T2Q5RkF4R2dOQmowSmFnTXMzSzYwcURCeTc0RVVsYkVXSEt0Y1VqSnc5OU5Zb1dxY2hrc20tNHI4TFNR?oc=5",
+   "desc": "",
+   "image": "",
+   "date": "2026-12-31T19:32:29.000Z",
+   "source": "NewmarketToday.ca"
+  },
+  {
+   "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+   "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+   "date": "2026-12-23T17:46:50Z",
+   "source": "Hacker News",
+   "extra": "▲ 500",
+   "score": 500
+  },
+  {
+   "title": "Pittsburgh-raised Mihir Garimella raises $68 million for AI startup Actively",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVi00bEhUNDF5YXlqUkptZmg2bHdTV3ptM0thakxWNnZ3WjBmTmN5MnNueHNYZkdxUW5TUkV5QVVER1VpT3BLdm9yWHg0MmlCaVRaRU9sa3BVOFdPZGNmZXFQU201b3RDeDF4Z3I5YUZEbmEyTFI0UXN3Mkl6Mm5pbXVyQ3QxWHVIRXFiTnlEb3BnWDFiZ2ZVemg0Wl9BN0hKVk5TMmE3VGZTLXZrNEVDcmdLRnVPQ1FPTHBlYzBGOA?oc=5",
+   "desc": "",
+   "image": "",
+   "date": "2027-01-01T07:57:40.000Z",
+   "source": "NewsBytes"
+  },
+  {
+   "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdnpxRFVvTlI4VGRhRUtkLVZQMkluMWZHTmZXOV9Ob3hXYXM4X2dobjR1WmZKR21neFlvQ09VSnY2Sm16TWJTLWEzMG5ZV2c4alpXVnB1OVNkOTZ6WGRGZG8wSWtlRzgxdlRhT19NY1ZRZW1ob2VOOTREMmxPSmpuTy1fQmljMWZkcDBDZlJhWWNGQmIweVI2eV9BcXFZUi00ZUZzdjctOWl0MUM4V3Fz?oc=5",
+   "desc": "",
+   "image": "",
+   "date": "2026-12-31T18:30:00.000Z",
+   "source": "TechCrunch"
+  },
+  {
+   "title": "The frustrations of Show HN in the AI age",
+   "url": "https://timjansen.id/p/feed/post/21",
+   "date": "2027-01-01T15:42:20Z",
+   "source": "Hacker News",
+   "extra": "▲ 350",
+   "score": 350
+  },
+  {
+   "title": "Zepto raises Rs 444 crore from existing backers; valuation down 19% from last round",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQem04cEpYY01LWUE0M0F3WnVycjFTU2w1Y0Itc2Q2ZDdpUExaZjdSMW5BUHpjQzdnZmhpMHpEaFVkWDVQaHJmTWs2QllVZlQ3UFJJMjllU1ZFVUV3WENYSjVjRWF2U0VKX3k5ZHRuNTRDSzdIRTJONFBTM1UzX2VMT0k2OUh4bkVBRXVMVVNMblZ5MHFZNEQtUzJ1S2NPOG1zWmNLbFRyUllud284NVdPMkY4Z3RMVHlsRlFTelBfdFRfOFo4aHpVT2lzbWFQZXZYNkRYUll0WWtHal9TSlFVRW5aTdIB6AFBVV95cUxNMG5CdUI5WU51WjBSU1FITVVJb2pQYnBtLWFrejVOY1FCQVA5cjR2LVZnaG40QjljVV95X2kxQ3NFQlRoQTR2blFDMVo2UmZ5ZjJ3QzlwWHFnMThlZUJ0dWtoNlM0SDk3ejNqcDcweF91SjVySjRKYzctWFJlaFJvT0l1eHozR0U4NWZmUkxPMGZER3B4VExQYnBoVTZNZlpzdE0zM0tGQ1Q3d09VeVA1SUtseDFPZi1wM0JsNF9BemRZOHZtQ3d6ZjJUclh3d1dnekRrVDJHMTZZalpCY1dyeXFSdnlqWU9f?oc=5",
+   "desc": "",
+   "image": "",
+   "date": "2027-01-01T04:50:49.000Z",
+   "source": "The Economic Times"
+  },
+  {
+   "title": "Australian startup launches platform to modernise film location scouting",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdmRpZUxZdUNqdVZSQkRMOFFNVkMwVGFZeHhxYm5Ca0JPZ19wNjdBSF9JWm9OQnN5R1N1WXFyR3NkLVg0d1ZaVnBIWmdCV0ZJTHVLemNMQWQzcnhydFNMNF92bndCU0VwR0VSc0JsNktkRktGOVVxTXVpTEVxaXR1NVpFSGVkQllpc0xHbmlWakhtM1ZrUVlKbVNwN3d4c1JPXzM5QWNCOE1wRmxweFhzWmV1OU0?oc=5",
+   "desc": "",
+   "image": "",
+   "date": "2026-12-30T21:52:04.000Z",
+   "source": "FilmInk"
+  }
+ ],
+ "learn": {
+  "prep": [
+   {
+    "title": "Top Asked Meta (Facebook) Interview Questions and Answers for 2027",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE55VmV5MlVod0ZSVDVYbVpxRDdnVWV2emFiTUc1WDZSV0tGY1Nsd2pxLWtaNHZfSHEybndOOHdISEZWc1BoWjd0c3d2UHlsd2hwMUg2akNQYXBVLV9xX21Wc1ZnaFUwNGhHS1NkaEtCUGpSQW5ZUXJwOTNkY1A?oc=5",
+    "desc": "",
+    "image": "",
+    "date": "2026-11-13T08:00:00.000Z",
+    "source": "Simplilearn.com",
+    "tag": "Meta"
+   },
+   {
+    "title": "i asked amazon’s ai assistant to find bugs for me during my OA. here’s what happened.",
+    "url": "https://whyankush07.medium.com/i-asked-amazons-ai-assistant-to-find-bugs-for-me-during-my-oa-here-s-what-happened-176a3571c53d?source=rss------faang-5",
+    "desc": "&#x201C;i can&#x2019;t assist with finding errors.&#x201D; Continue reading on Medium »",
+    "image": "https://cdn-images-1.medium.com/max/736/1*hBrhI6doVO5sch3GeCz_IA.jpeg",
+    "date": "2026-12-19T08:31:09.000Z",
+    "source": "Medium · ankush",
+    "tag": "Amazon"
+   },
+   {
+    "title": "25 Google Forward Deployed Engineer (FDE) Interview Challenges to Prepare for in 2027",
+    "url": "https://medium.com/@trivajay259/25-google-forward-deployed-engineer-fde-interview-challenges-to-prepare-for-in-2027-7084b9722089?source=rss------google_interview-5",
+    "desc": "Beyond LeetCode and prompt engineering: 25 practical challenges covering Python, distributed systems, enterprise AI, production debugging&#x2026; Continue reading on Medium »",
+    "image": "https://cdn-images-1.medium.com/max/1730/1*nYGCnMWidYgWRMp6C1jMjA.png",
+    "date": "2026-12-14T13:46:55.000Z",
+    "source": "Medium · Ajay Kumar",
+    "tag": "Google"
+   },
+   {
+    "title": "Google CI System Design: Run a Million Tests in Ten Minutes",
+    "url": "https://medium.com/@nianxiaoming/google-ci-system-design-run-a-million-tests-in-ten-minutes-400099d67f85?source=rss------coding_interview-5",
+    "desc": "To run a million tests in ten minutes, subtract the non-test work from the deadline, then size test slots by total runtime and schedule to&#x2026; Continue reading on Medium »",
+    "image": "https://cdn-images-1.medium.com/max/1536/0*St-LtVG3xhHff6mc.png",
+    "date": "2027-01-02T05:01:02.000Z",
+    "source": "Medium · PracHub",
+    "tag": "Google"
+   },
+   {
+    "title": "7 Tricky AWS Interview Questions (and the Answer Most People Miss)",
+    "url": "https://dev.to/aws-builders/7-tricky-aws-interview-questions-and-the-answer-most-people-miss-2d95",
+    "desc": "Some AWS interview questions have an obvious answer, and the obvious answer is wrong. They aren't...",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fx6n83wvg1y6ro68jqedl.png",
+    "date": "2026-12-27T13:00:00Z",
+    "tag": "AWS",
+    "source": "Sedat SALMAN",
+    "extra": "♥ 8"
+   },
+   {
+    "title": "Is LeetCode Still Enough for Big Tech Interviews in 2026? What 3,432 Reported Questions Show",
+    "url": "https://dev.to/kevin2023code/is-leetcode-still-enough-for-big-tech-interviews-in-2026-what-3432-reported-questions-show-1lp0",
+    "desc": "Algorithm coding is still the biggest gate, but at senior level system design, object-oriented design and behavioral rounds carry most of the loop. Counts by company, round and level.",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9nw6not5jk2hihq4ot4y.png",
+    "date": "2026-12-08T09:37:24Z",
+    "tag": "Big Tech",
+    "source": "Kevin Liu",
+    "extra": "♥ 0"
+   },
+   {
+    "title": "The visible shift from generic leetcode questions to custom design questions in FAANG",
+    "url": "https://anikhetmulky.medium.com/the-visible-shift-from-generic-leetcode-questions-to-custom-design-questions-in-faang-18dadb477730?source=rss------faang-5",
+    "desc": "In the world of AI, a lot of the competitive algorithm problems we all grind for interviews seem to be dependent on rote learning. Continue reading on Medium »",
+    "image": "https://cdn-images-1.medium.com/max/738/0*zCLdhvaMqZ9Yft0c",
+    "date": "2026-12-14T22:45:40.000Z",
+    "source": "Medium · Anikhet Mulky",
+    "tag": "FAANG"
+   },
+   {
+    "title": "Google FDE Python Debugging Interview Preparation 2027: The Complete Engineering Guide",
+    "url": "https://medium.com/@trivajay259/google-fde-python-debugging-interview-preparation-2027-the-complete-engineering-guide-8dcee3640f5e?source=rss------google_interview-5",
+    "desc": "Beyond LeetCode: Master Production Debugging, Concurrency, AI-Generated Code Review and Engineering Judgment Continue reading on Medium »",
+    "image": "https://cdn-images-1.medium.com/max/652/1*8_g6ZqYHKjPHMbLu_d2WfA.png",
+    "date": "2026-12-10T12:06:27.000Z",
+    "source": "Medium · Ajay Kumar",
+    "tag": "Google"
+   },
+   {
+    "title": "Google Interview Question: Meeting room allocation",
+    "url": "https://medium.com/@poojasanika01/google-interview-question-meeting-room-allocation-b3b36ce084f5?source=rss------google_interview-5",
+    "desc": "The problem you&#x2019;re describing is similar to the interval scheduling or meeting room allocation problem. The idea is to allocate rooms to&#x2026; Continue reading on Medium »",
+    "image": "https://cdn-images-1.medium.com/max/2600/1*SvXJuQYDbb85HD2QofYpDA.avif",
+    "date": "2026-11-25T10:46:21.000Z",
+    "source": "Medium · Pooja G",
+    "tag": "Google"
+   },
+   {
+    "title": "System Design Interview Questions for Google SDE-2 (L4) Engineers",
+    "url": "https://medium.com/@knowusbetter/system-design-interview-questions-for-google-sde-2-l4-engineers-ef601489f1ff?source=rss------google_interview-5",
+    "desc": "What happens when millions of users depend on a system that must respond in milliseconds without failing? That is the kind of engineering&#x2026; Continue reading on Medium »",
+    "image": "https://cdn-images-1.medium.com/max/1200/1*fI4Ic7M8-sg1us6LYSWXCA.jpeg",
+    "date": "2026-11-13T06:36:01.000Z",
+    "source": "Medium · Know Us Better",
+    "tag": "Google"
+   },
+   {
+    "title": "The Google OA Cheat Sheet: Every Pattern I’ve Seen in 2027",
+    "url": "https://medium.com/@fahimulhaq/the-google-oa-cheat-sheet-every-pattern-ive-seen-in-2026-d83ff1a6ac5c?source=rss------google_interview-5",
+    "desc": "Every pattern here comes from actual 2027 Google OA attempts, debriefed with me through mockinterviews.dev coaching sessions and candidate&#x2026; Continue reading on Medium »",
+    "image": "https://cdn-images-1.medium.com/max/1024/1*ajbrtiYf7DmzlzRng75Aew.png",
+    "date": "2026-10-08T06:17:25.000Z",
+    "source": "Medium · Fahim ul Haq",
+    "tag": "Google"
+   },
+   {
+    "title": "Google FDE Interview Problem: Why HashMap + Doubly Linked List Gives O(1) Cache Operations",
+    "url": "https://medium.com/@trivajay259/google-fde-interview-problem-why-hashmap-doubly-linked-list-gives-o-1-cache-operations-903a75e49730?source=rss------google_interview-5",
+    "desc": "Google FDE Interview Problem: Designing O(1) Access and Reordering with a HashMap + Doubly Linked List Continue reading on Medium »",
+    "image": "",
+    "date": "2026-09-29T21:09:54.000Z",
+    "source": "Medium · Ajay Kumar",
+    "tag": "Google"
+   }
+  ],
+  "systemdesign": [
+   {
+    "title": "Designing a comment replies system with infinite nesting in MongoDB (for Axion)",
+    "url": "https://dev.to/startupcafe/designing-a-comment-replies-system-with-infinite-nesting-in-mongodb-for-axion-2io1",
+    "desc": "Heyya buds! 👋🏼 I'm currently planning to build the comment replies system for Axion (my small...",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8m4nkqlewq9uk2bpoyhm.png",
+    "date": "2026-12-29T23:05:56Z",
+    "tag": "#systemdesign",
+    "source": "Seif Eid",
+    "extra": "♥ 23"
+   },
+   {
+    "title": "Why I'm planning to use separate endpoints with shared logic for likes in Axion",
+    "url": "https://dev.to/startupcafe/why-im-planning-to-use-separate-endpoints-with-shared-logic-for-likes-in-axion-k0j",
+    "desc": "Hey guys! 🤗 I'm back, and today let's have a really good debate: should I make one single route for...",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fixoad8glodx34ddjo4s2.png",
+    "date": "2026-12-29T19:17:00Z",
+    "tag": "#systemdesign",
+    "source": "Seif Eid",
+    "extra": "♥ 34"
+   },
+   {
+    "title": "Can you tell which tab wrote the last sentence?",
+    "url": "https://dev.to/mohsenfallahnjd/can-you-tell-which-tab-wrote-the-last-sentence-4lg4",
+    "desc": "A lost update happens when an old copy saves over a newer edit. A revision check lets the editor catch the conflict and keep your unsaved text.",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fbitlyst.blog%2Fassets%2Flost-update-cover.jpg",
+    "date": "2026-12-31T17:43:25Z",
+    "tag": "#systemdesign",
+    "source": "Mohsen Fallahnejad",
+    "extra": "♥ 2"
+   },
+   {
+    "title": "Practising system design out loud with an AI interviewer that runs on my own Claude Code",
+    "url": "https://dev.to/shreyasht/practising-system-design-out-loud-with-an-ai-interviewer-that-runs-on-my-own-claude-code-566i",
+    "desc": "I like system design, and I want to keep myself up to date with it. Reading helps. Videos help. But I...",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F02hy5jz210wbgwgcxlbt.png",
+    "date": "2026-12-27T14:53:06Z",
+    "tag": "#systemdesign",
+    "source": "Shreyash",
+    "extra": "♥ 0"
+   },
+   {
+    "title": "You Added One Cache Server and 80% of Your Keys Moved. Here Is the Fix",
+    "url": "https://dev.to/aj0070/you-added-one-cache-server-and-80-of-your-keys-moved-here-is-the-fix-1bm4",
+    "desc": "Why hash(key) % N reshuffles almost everything when a server joins, and how a hash ring with virtual nodes moves only a fair share.",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffmza8xi06u2aenbzy7di.png",
+    "date": "2027-01-01T06:53:56Z",
+    "tag": "#systemdesign",
+    "source": "Jash Ambaliya",
+    "extra": "♥ 0"
+   },
+   {
+    "title": "Seven Characters, 3.5 Trillion Links: The Real Design of a URL Shortener",
+    "url": "https://dev.to/aj0070/seven-characters-35-trillion-links-the-real-design-of-a-url-shortener-2p74",
+    "desc": "Why counters beat hashes for short codes, why 302 beats 301, and how a shortener serves redirects without touching its database.",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fp6lsula2qgw2st99nnu6.png",
+    "date": "2026-12-29T06:54:05Z",
+    "tag": "#systemdesign",
+    "source": "Jash Ambaliya",
+    "extra": "♥ 0"
+   },
+   {
+    "title": "Redis or a bigger Postgres? I priced both at 20,000 requests a second",
+    "url": "https://dev.to/umarwebdev/redis-or-a-bigger-postgres-i-priced-both-at-20000-requests-a-second-22gb",
+    "desc": "Someone left this comment under one of my posts:   Do later levels let you compare two designs side...",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F20c086gxc6hjpwmv1gj4.png",
+    "date": "2026-12-31T19:02:03Z",
+    "tag": "#systemdesign",
+    "source": "Umar Shaikh",
+    "extra": "♥ 1"
+   },
+   {
+    "title": "Your Crawler Is Fast Enough. The Hard Part Is Being Patient With Hosts",
+    "url": "https://dev.to/aj0070/your-crawler-is-fast-enough-the-hard-part-is-being-patient-with-hosts-28ln",
+    "desc": "How a web-scale crawler picks the next URL, stays polite to every site and avoids fetching the same page twice.",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fnwyrbp1p0naks3cg6ipb.png",
+    "date": "2026-12-30T06:54:16Z",
+    "tag": "#systemdesign",
+    "source": "Jash Ambaliya",
+    "extra": "♥ 0"
+   },
+   {
+    "title": "Checkout took 18 ms. Why were 1.4 million orders still waiting?",
+    "url": "https://dev.to/aguywhobuilds/checkout-took-18-ms-why-were-14-million-orders-still-waiting-144i",
+    "desc": "Imagine you’re selling the last ticket to a concert. Two people tap Buy. Both get a response in under...",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8h6sqapgz5lgmr5sjqcd.png",
+    "date": "2026-12-30T18:13:53Z",
+    "tag": "#systemdesign",
+    "source": "AGuyWhoBuilds",
+    "extra": "♥ 1"
+   }
+  ],
+  "webdev": [
+   {
+    "title": "Yes, December Has 32 Days. No, JavaScript Isn't Broken",
+    "url": "https://dev.to/sylwia-lask/yes-december-has-32-days-no-javascript-isnt-broken-2bn0",
+    "desc": "The year is almost over, and many of us finally have some time off. Wouldn’t it be lovely if we could...",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F46bj3ijtm9bsy1cnoq8g.png",
+    "date": "2026-12-27T14:09:43Z",
+    "tag": "#webdev",
+    "source": "Sylwia Laskowska",
+    "extra": "♥ 210"
+   },
+   {
+    "title": "The Startup Café Weekly ☕ Edition 3, the holiday table",
+    "url": "https://dev.to/startupcafe/the-startup-cafe-weekly-edition-3-the-holiday-table-31gp",
+    "desc": "🗓️ Week of 21 to 27 December 2026 · Edition №3 · The holiday table  Hey friend, you made it. Take the...",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fu0peaob1oexe9d16lkkk.png",
+    "date": "2026-12-27T11:18:27Z",
+    "tag": "#webdev",
+    "source": "Hanzla Baig",
+    "extra": "♥ 79"
+   },
+   {
+    "title": "Ink & Diff: Your AI Moved the Code. Your Map Didn't.",
+    "url": "https://dev.to/thethirdcup/ink-diff-your-ai-moved-the-code-your-map-didnt-243f",
+    "desc": "Every green dashboard is a polite lie until you check whether the river moved.   ☕ A quick note...",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fwdxhdgeqhuerl7dz1j40.gif",
+    "date": "2027-01-01T10:39:00Z",
+    "tag": "#webdev",
+    "source": "CatNight A",
+    "extra": "♥ 64"
+   },
+   {
+    "title": "I Built a Government Department for Doing Absolutely Nothing. Yes, Seriously.",
+    "url": "https://dev.to/necoz/i-built-a-government-department-for-doing-absolutely-nothing-yes-seriously-4pi6",
+    "desc": "What if you needed official permission to procrastinate?  What if eating snacks outside scheduled...",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fiyie9ulaz6imd5to72yp.png",
+    "date": "2026-12-26T11:41:01Z",
+    "tag": "#webdev",
+    "source": "Puneet Kumar Mishra",
+    "extra": "♥ 62"
+   },
+   {
+    "title": "try/catch Not Catching Async Errors? You Hung Up Too Soon",
+    "url": "https://dev.to/shubhradev/trycatch-not-catching-async-errors-you-hung-up-too-soon-2e0d",
+    "desc": "Your try/catch is right there, looking very responsible. The async error walks straight past it, the...",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fcfxmingzz8pqyjn7zpxf.png",
+    "date": "2026-12-29T14:34:14Z",
+    "tag": "#webdev",
+    "source": "Shubhra Pokhariya",
+    "extra": "♥ 66"
+   },
+   {
+    "title": "Beyond Simple Tutorials: Applying React to Real Engineering Problems - EV Charging Dashboard (Intro)",
+    "url": "https://dev.to/cathylai/beyond-simple-tutorials-applying-react-to-real-engineering-problems-ev-charging-dashboard-intro-48j3",
+    "desc": "You already know the core React primitives: local state, memo(), and TanStack Query for server state....",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9q30phe9mql50egkv1h1.png",
+    "date": "2026-12-28T02:56:27Z",
+    "tag": "#webdev",
+    "source": "Cathy Lai",
+    "extra": "♥ 22"
+   },
+   {
+    "title": "I wanted to add borders to my GitHub README images automatically. Here is a small website I built. 😊",
+    "url": "https://dev.to/necoz/i-wanted-to-add-borders-to-my-github-readme-images-automatically-here-is-a-small-website-i-built-16a7",
+    "desc": "First, I'll explain why I wanted borders.  Without a border:    As you can see, the background color...",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhwgjb38p08x6jbsqq3xs.png",
+    "date": "2026-12-31T12:10:01Z",
+    "tag": "#webdev",
+    "source": "EffessDev",
+    "extra": "♥ 65"
+   },
+   {
+    "title": "My Browser Tool Accepted 0%. The Preview Stayed at 75%.",
+    "url": "https://dev.to/gde/my-browser-tool-accepted-0-the-preview-stayed-at-75-4eil",
+    "desc": "Set a swatch preview to 60% opacity and it changes. Set it to 1% and it changes. Set it to 0% and the...",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fex2dpy0zrq3wnenm701z.jpg",
+    "date": "2026-12-26T14:58:00Z",
+    "tag": "#webdev",
+    "source": "Raju Dandigam",
+    "extra": "♥ 22"
+   },
+   {
+    "title": "Day 37 of Building CrowdWide — Another Social Platform? Yeah, I Know What You're Thinking. 💀",
+    "url": "https://dev.to/startupcafe/day-37-of-building-crowdwide-another-social-platform-yeah-i-know-what-youre-thinking-3ej0",
+    "desc": "I was building a social media platform with a special algorithm that gives new voices and communities...",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fuh6tis0v7rs8yii9tfju.png",
+    "date": "2026-12-30T10:31:31Z",
+    "tag": "#webdev",
+    "source": "Puneet Kumar Mishra",
+    "extra": "♥ 61"
+   }
+  ],
+  "javascript": [
+   {
+    "title": "Yes, December Has 32 Days. No, JavaScript Isn't Broken",
+    "url": "https://dev.to/sylwia-lask/yes-december-has-32-days-no-javascript-isnt-broken-2bn0",
+    "desc": "The year is almost over, and many of us finally have some time off. Wouldn’t it be lovely if we could...",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F46bj3ijtm9bsy1cnoq8g.png",
+    "date": "2026-12-27T14:09:43Z",
+    "tag": "#javascript",
+    "source": "Sylwia Laskowska",
+    "extra": "♥ 210"
+   },
+   {
+    "title": "I Built a Government Department for Doing Absolutely Nothing. Yes, Seriously.",
+    "url": "https://dev.to/necoz/i-built-a-government-department-for-doing-absolutely-nothing-yes-seriously-4pi6",
+    "desc": "What if you needed official permission to procrastinate?  What if eating snacks outside scheduled...",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fiyie9ulaz6imd5to72yp.png",
+    "date": "2026-12-26T11:41:01Z",
+    "tag": "#javascript",
+    "source": "Puneet Kumar Mishra",
+    "extra": "♥ 62"
+   },
+   {
+    "title": "try/catch Not Catching Async Errors? You Hung Up Too Soon",
+    "url": "https://dev.to/shubhradev/trycatch-not-catching-async-errors-you-hung-up-too-soon-2e0d",
+    "desc": "Your try/catch is right there, looking very responsible. The async error walks straight past it, the...",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fcfxmingzz8pqyjn7zpxf.png",
+    "date": "2026-12-29T14:34:14Z",
+    "tag": "#javascript",
+    "source": "Shubhra Pokhariya",
+    "extra": "♥ 66"
+   },
+   {
+    "title": "I rebuilt India's monuments in three.js with Claude Opus 5.6, and now they have weather",
+    "url": "https://dev.to/amananandrai/i-rebuilt-indias-monuments-in-threejs-with-claude-opus-56-and-now-they-have-weather-enp",
+    "desc": "Claude Opus 5.6 dropped, and my feed filled up with 3D scenes. Realistic-looking ones, made with...",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fepyfvp5t7483apsmqkcn.png",
+    "date": "2026-12-31T11:12:50Z",
+    "tag": "#javascript",
+    "source": "amananandrai",
+    "extra": "♥ 42"
+   },
+   {
+    "title": "My Browser Tool Accepted 0%. The Preview Stayed at 75%.",
+    "url": "https://dev.to/gde/my-browser-tool-accepted-0-the-preview-stayed-at-75-4eil",
+    "desc": "Set a swatch preview to 60% opacity and it changes. Set it to 1% and it changes. Set it to 0% and the...",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fex2dpy0zrq3wnenm701z.jpg",
+    "date": "2026-12-26T14:58:00Z",
+    "tag": "#javascript",
+    "source": "Raju Dandigam",
+    "extra": "♥ 22"
+   },
+   {
+    "title": "Billy Debug needs testers: will you play it with me?",
+    "url": "https://dev.to/necoz/billy-debug-needs-testers-will-you-play-it-with-me-1ap6",
+    "desc": "Billy Debug now has three levels in test mode. Try them on PC or on your phone and tell me honestly what you think.",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fnjxm9mfkl6pf12xjfbkm.png",
+    "date": "2026-12-28T08:53:05Z",
+    "tag": "#javascript",
+    "source": "Antonio ",
+    "extra": "♥ 36"
+   },
+   {
+    "title": "I added a \"Pause Log\" button to my debug overlay, because I couldn't read my own logs",
+    "url": "https://dev.to/csm-armoured-adventures/i-added-a-pause-log-button-to-my-debug-overlay-because-i-couldnt-read-my-own-logs-1gbi",
+    "desc": "Happy New Year, everyone! 🎆 Even today I'm working, because there were some requests, hahaha.  I...",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F19yxb2ua6f9ynxqzpw4t.jpg",
+    "date": "2027-01-01T10:16:52Z",
+    "tag": "#javascript",
+    "source": "Antonio ",
+    "extra": "♥ 25"
+   },
+   {
+    "title": "My SQL Query Took 121ms. Why Did Node.js Take 1,465ms?",
+    "url": "https://dev.to/taqui/my-sql-query-took-121ms-why-did-nodejs-take-1465ms-23l9",
+    "desc": "So in my last article, I used a 120ms timer to explain how a server can handle 1,000 requests per...",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fpns9l3wbv0u99mclgcct.png",
+    "date": "2026-12-28T07:01:39Z",
+    "tag": "#javascript",
+    "source": "Taqui",
+    "extra": "♥ 24"
+   },
+   {
+    "title": "Where is my bus, and do I need to hurry?",
+    "url": "https://dev.to/remdore/where-is-my-bus-and-do-i-need-to-hurry-1oh4",
+    "desc": "The app now tells you \"Leave now\" or \"Run\" for the trams and buses around you. That verdict is only...",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3xxelupjyh28paizr6gv.png",
+    "date": "2026-12-29T09:13:34Z",
+    "tag": "#javascript",
+    "source": "Remdore",
+    "extra": "♥ 7"
+   }
+  ],
+  "python": [
+   {
+    "title": "How to Read Python MLflow Expectations in TypeScript Without Losing false",
+    "url": "https://dev.to/gde/how-to-read-python-mlflow-expectations-in-typescript-without-losing-false-hhn",
+    "desc": "A Python test writes false as the expected answer. A second line writes true as feedback. Both rows...",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fongzin82066qz8dqfikv.jpg",
+    "date": "2027-01-01T15:15:00Z",
+    "tag": "#python",
+    "source": "Raju Dandigam",
+    "extra": "♥ 16"
+   },
+   {
+    "title": "Pixels Are Tokens: My AI Tutor Got Every Answer Right, and Sentry Showed It Wasting 67% of Its Tokens",
+    "url": "https://dev.to/pawan003/pixels-are-tokens-my-ai-tutor-got-every-answer-right-and-sentry-showed-it-wasting-67-of-its-g2",
+    "desc": "This is a submission for the Sentry Agent Tracing Challenge  A phone photo of one homework page costs...",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fif4luycine0uwg4bt98e.png",
+    "date": "2026-12-26T18:11:13Z",
+    "tag": "#python",
+    "source": "Pawan Singh Bhandari",
+    "extra": "♥ 59"
+   },
+   {
+    "title": "My SEO agent got 23 out of 24 title counts wrong. Sentry revealed it. Code fixed it.",
+    "url": "https://dev.to/dannwaneri/my-seo-agent-got-23-out-of-24-title-counts-wrong-sentry-revealed-it-code-fixed-it-1h27",
+    "desc": "This is a submission for the Sentry Agent Tracing Challenge.  Notes for the...",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbnh1eu7s1261qkk2ph6s.png",
+    "date": "2026-12-26T06:40:48Z",
+    "tag": "#python",
+    "source": "Daniel Nwaneri",
+    "extra": "♥ 43"
+   },
+   {
+    "title": "I Injected 16 Bugs Into My ML Experiment. The Tests Caught Only 5.",
+    "url": "https://dev.to/necoz/i-injected-16-bugs-into-my-ml-experiment-the-tests-caught-only-5-1nfa",
+    "desc": "I planted sixteen plausible defects in my ML experiment. The relevant tests caught five. A five-row example shows how the wrong denominator passed.",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fwww.pkazantsev.com%2Fwriting%2Fnerv-mutation-testing%2Fcover.png%3Fv%3D20261227",
+    "date": "2026-12-27T16:18:23Z",
+    "tag": "#python",
+    "source": "Pavel Kazantsev 💎",
+    "extra": "♥ 49"
+   },
+   {
+    "title": "What Sofia's live transit data really shows",
+    "url": "https://dev.to/remdore/what-sofias-live-transit-data-really-shows-1cha",
+    "desc": "It's the second day of Christmas in Sofia, a public holiday, and I'm watching a map of every tram,...",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fflzjh3nssxavgurptbcu.png",
+    "date": "2026-12-26T21:23:41Z",
+    "tag": "#python",
+    "source": "Remdore",
+    "extra": "♥ 19"
+   },
+   {
+    "title": "My claims agent would have paid LKR 3 million on claims it should have refused",
+    "url": "https://dev.to/mohamednizzad/my-claims-agent-would-have-paid-lkr-3-million-on-claims-it-should-have-refused-5ak6",
+    "desc": "This is a submission for the Sentry Agent Tracing Challenge           The Summary   Across 34...",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqo9iyvvzipme7pj97atd.png",
+    "date": "2026-12-26T16:27:22Z",
+    "tag": "#python",
+    "source": "Nizzad",
+    "extra": "♥ 43"
+   },
+   {
+    "title": "How I edited a 1-hour documentary with Python, FFmpeg, and 14 build scripts",
+    "url": "https://dev.to/kakeroth/how-i-edited-a-1-hour-documentary-with-python-ffmpeg-and-14-build-scripts-5ela",
+    "desc": "Seven minutes into Hanuman: Boy Warrior, a PS2 game Sony released in India in 2009, I caught myself...",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5xpdj3s2787sr9bpn0mp.png",
+    "date": "2026-12-27T13:37:39Z",
+    "tag": "#python",
+    "source": "Kanak Waradkar",
+    "extra": "♥ 41"
+   },
+   {
+    "title": "I counted every loading screen in a 2009 PS2 game: 124 loads in under 5 hours",
+    "url": "https://dev.to/kakeroth/i-counted-every-loading-screen-in-a-2009-ps2-game-124-loads-in-under-5-hours-dm0",
+    "desc": "Seven minutes into Hanuman: Boy Warrior, a PS2 game Sony released in India in 2009, I said this into...",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvcncyd7gj3f9qlgl2m1t.png",
+    "date": "2026-12-26T12:58:47Z",
+    "tag": "#python",
+    "source": "Kanak Waradkar",
+    "extra": "♥ 36"
+   },
+   {
+    "title": "A transit router in plain Python, load-tested on App Platform",
+    "url": "https://dev.to/remdore/a-transit-router-in-plain-python-load-tested-on-app-platform-2cpm",
+    "desc": "The first time I pointed a load test at my app, 42 of 100 requests failed. Nothing had crashed. The...",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frnoznmjj5c4mlqthh42e.png",
+    "date": "2026-12-27T08:22:24Z",
+    "tag": "#python",
+    "source": "Remdore",
+    "extra": "♥ 12"
+   }
+  ],
+  "ai": [
+   {
+    "title": "DEV Gave Me a One Year Badge. I Made Some for You.",
+    "url": "https://dev.to/earlgreyhot1701d/dev-gave-me-a-one-year-badge-i-made-some-for-you-ce7",
+    "desc": "A thank you to the people in my comments, and to DEV for creating this space. Also, one bot.   TL;DR:...",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fh1aiksvq1gri7rclfcpn.gif",
+    "date": "2026-12-29T04:30:25Z",
+    "tag": "#ai",
+    "source": "Earl Grey",
+    "extra": "♥ 135"
+   },
+   {
+    "title": "Trying to Get Hired While AI Writes the Code?",
+    "url": "https://dev.to/codenewbie/trying-to-get-hired-while-ai-writes-the-code-2ad7",
+    "desc": "Hi friends! 👋  If you're trying to land your first developer job right now, or you're wondering if...",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdc5wwzjwm0xn3ow7b535.png",
+    "date": "2026-12-28T10:07:35Z",
+    "tag": "#ai",
+    "source": "Lauren Lee👩🏼‍💻",
+    "extra": "♥ 58"
+   },
+   {
+    "title": "changelog-bot v1.0.0 Is Here!! 🎉🤖",
+    "url": "https://dev.to/necoz/changelog-bot-v100-is-here-1gcl",
+    "desc": "After more than a year of development, changelog-bot v1.0.0 is finally here!!! 🚀                     ...",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fd26d17is4xtxta6d6erw.gif",
+    "date": "2026-12-30T17:22:49Z",
+    "tag": "#ai",
+    "source": "nyaomaru",
+    "extra": "♥ 122"
+   },
+   {
+    "title": "Over 400 comments fixed my AI audit record",
+    "url": "https://dev.to/startupcafe/over-400-comments-fixed-my-ai-audit-record-2en7",
+    "desc": "Six months after an AI system makes a decision, someone will ask you to explain it. It might be a...",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frp6ssff2asllmku6xs7z.png",
+    "date": "2026-12-27T22:23:34Z",
+    "tag": "#ai",
+    "source": "Nnamdi Felix Ibe",
+    "extra": "♥ 106"
+   },
+   {
+    "title": "My AI agent said it cleared two queues. It never made the call.",
+    "url": "https://dev.to/aws-builders/my-ai-agent-said-it-cleared-two-queues-it-never-made-the-call-5bg",
+    "desc": "CloudTrail and a live re-read caught 44 of 52 bad agent reports. One LLM judge for conclusions caught the other 8. 0 of 40 clean reports flagged.",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fsimplynadaf%2Fagent-auditor%2Fmain%2Fdocs%2Fgithub-cover.png",
+    "date": "2026-12-29T18:22:09Z",
+    "tag": "#ai",
+    "source": "Sarvar Nadaf",
+    "extra": "♥ 59"
+   },
+   {
+    "title": "I Evolved Prompts on Google Cloud, and a Single Reflection Did Just as Well",
+    "url": "https://dev.to/gde/i-evolved-prompts-on-google-cloud-and-a-single-reflection-did-just-as-well-3mb5",
+    "desc": "I spent about $60 testing evolutionary algorithms on Gemini prompts (in both English and Portuguese)....",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Faxjo1u8x5ed6sk86g3z6.png",
+    "date": "2026-12-29T02:07:31Z",
+    "tag": "#ai",
+    "source": "Ícaro Marcelino",
+    "extra": "♥ 32"
+   },
+   {
+    "title": "Ink & Diff: Your AI Moved the Code. Your Map Didn't.",
+    "url": "https://dev.to/thethirdcup/ink-diff-your-ai-moved-the-code-your-map-didnt-243f",
+    "desc": "Every green dashboard is a polite lie until you check whether the river moved.   ☕ A quick note...",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fwdxhdgeqhuerl7dz1j40.gif",
+    "date": "2027-01-01T10:39:00Z",
+    "tag": "#ai",
+    "source": "CatNight A",
+    "extra": "♥ 64"
+   },
+   {
+    "title": "OpenAI's researchers couldn't say what their own AI agents decided",
+    "url": "https://dev.to/ndcodes/openais-researchers-couldnt-say-what-their-own-ai-agents-decided-116g",
+    "desc": "On the decisions they rated most important, OpenAI researchers correctly picked what their own coding...",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fruuvre067mlvg25cpxwy.png",
+    "date": "2026-12-29T18:33:13Z",
+    "tag": "#ai",
+    "source": "Nnamdi Felix Ibe",
+    "extra": "♥ 67"
+   },
+   {
+    "title": "My agent scored all 10 jobs, then submitted an empty list. The status said success.",
+    "url": "https://dev.to/kidkender/my-agent-scored-all-10-jobs-then-submitted-an-empty-list-the-status-said-success-3al7",
+    "desc": "I have a small agent that scores freelance jobs for me. I send it 10 jobs, it reads my profile and...",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5j1t65wktz506zz81sxl.png",
+    "date": "2026-12-28T03:42:10Z",
+    "tag": "#ai",
+    "source": "Duck",
+    "extra": "♥ 78"
+   }
+  ],
+  "devops": [
+   {
+    "title": "CI/CD is underrated",
+    "url": "https://dev.to/thomasbnt/cicd-is-underrated-40j9",
+    "desc": "Every CI/CD pipeline runs. Few are really optimized.  15-minute workflows that could take 3, runners...",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fmwlp5t2wov5o9kptq0xn.webp",
+    "date": "2026-12-29T12:15:15Z",
+    "tag": "#devops",
+    "source": "Thomas Bonnet",
+    "extra": "♥ 117"
+   },
+   {
+    "title": "My AI agent said it cleared two queues. It never made the call.",
+    "url": "https://dev.to/aws-builders/my-ai-agent-said-it-cleared-two-queues-it-never-made-the-call-5bg",
+    "desc": "CloudTrail and a live re-read caught 44 of 52 bad agent reports. One LLM judge for conclusions caught the other 8. 0 of 40 clean reports flagged.",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fsimplynadaf%2Fagent-auditor%2Fmain%2Fdocs%2Fgithub-cover.png",
+    "date": "2026-12-29T18:22:09Z",
+    "tag": "#devops",
+    "source": "Sarvar Nadaf",
+    "extra": "♥ 59"
+   },
+   {
+    "title": "Stale Feature Flags: Seven Tills Took 10% Off. One Took It Personally",
+    "url": "https://dev.to/thethirdcup/stale-feature-flags-seven-tills-took-10-off-one-took-it-personally-15gf",
+    "desc": "On New Year's Day, the owner switched on one thing: 10% off.  Seven tills took 10% off. Till eight...",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fyetuvt8sr1bae3as7y97.png",
+    "date": "2027-01-01T15:13:02Z",
+    "tag": "#devops",
+    "source": "Shubhra Pokhariya",
+    "extra": "♥ 41"
+   },
+   {
+    "title": "OpenAI's researchers couldn't say what their own AI agents decided",
+    "url": "https://dev.to/ndcodes/openais-researchers-couldnt-say-what-their-own-ai-agents-decided-116g",
+    "desc": "On the decisions they rated most important, OpenAI researchers correctly picked what their own coding...",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fruuvre067mlvg25cpxwy.png",
+    "date": "2026-12-29T18:33:13Z",
+    "tag": "#devops",
+    "source": "Nnamdi Felix Ibe",
+    "extra": "♥ 67"
+   },
+   {
+    "title": "What my systemd timer does that my cron job didn't",
+    "url": "https://dev.to/alexgeorgiev17/what-my-systemd-timer-does-that-my-cron-job-didnt-52k6",
+    "desc": "I replaced a one-line cron job with a systemd timer and measured what actually changed: a 90-second job overlapped itself every 60 seconds under cron but never did under systemd, and four missed ticks vanished under cron while systemd caught up exactly once.",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvx412lgbwjuu6pmaplep.png",
+    "date": "2026-12-31T11:00:00Z",
+    "tag": "#devops",
+    "source": "Alex Georgiev",
+    "extra": "♥ 7"
+   },
+   {
+    "title": "Four lines in OpenSSH's changelog I decided to test",
+    "url": "https://dev.to/alexgeorgiev17/four-lines-in-opensshs-changelog-i-decided-to-test-27i8",
+    "desc": "OpenSSH 10.7 landed with more fixes than all of 2025 combined. I built both versions from source and found an exact 2048-key cap in ssh-agent, a closed shell-injection path in sftp, and one change that can silently break automated deployments.",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvfsx9qyrw6ietzg836cm.png",
+    "date": "2026-12-29T11:00:00Z",
+    "tag": "#devops",
+    "source": "Alex Georgiev",
+    "extra": "♥ 11"
+   },
+   {
+    "title": "What happens when you resize a running DigitalOcean Droplet",
+    "url": "https://dev.to/alexgeorgiev17/what-happens-when-you-resize-a-running-digitalocean-droplet-1jon",
+    "desc": "I resized a DigitalOcean Droplet while it was still switched on. DigitalOcean powered it off itself, resized it in under three minutes, and left it off, with no manual shutdown step needed.",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fso2tu5bkmhtl9r6jlb6w.png",
+    "date": "2026-12-28T09:51:22Z",
+    "tag": "#devops",
+    "source": "Alex Georgiev",
+    "extra": "♥ 9"
+   },
+   {
+    "title": "Your agent's retry loop is a billing multiplier — not a safety net",
+    "url": "https://dev.to/tokenlat/your-agents-retry-loop-is-a-billing-multiplier-not-a-safety-net-423f",
+    "desc": "A timeout can charge you twice: once for the call that failed, and again for the retry that repeats...",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fylsrqj8g2a5fshiqf050.jpg",
+    "date": "2026-12-29T13:00:00Z",
+    "tag": "#devops",
+    "source": "TokenLat",
+    "extra": "♥ 7"
+   },
+   {
+    "title": "An Agent Can Propose the Work. What Gets to Change the Repo?",
+    "url": "https://dev.to/spboyer/an-agent-can-propose-the-work-what-gets-to-change-the-repo-2lk7",
+    "desc": "I watched an agentic workflow make a change it had no business making. The agent said it had checked...",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fu09idyndlwkvaqc8o4ow.png",
+    "date": "2026-12-30T17:32:49Z",
+    "tag": "#devops",
+    "source": "Shayne Boyer",
+    "extra": "♥ 3"
+   }
+  ],
+  "react": [
+   {
+    "title": "Beyond Simple Tutorials: Applying React to Real Engineering Problems - EV Charging Dashboard (Intro)",
+    "url": "https://dev.to/cathylai/beyond-simple-tutorials-applying-react-to-real-engineering-problems-ev-charging-dashboard-intro-48j3",
+    "desc": "You already know the core React primitives: local state, memo(), and TanStack Query for server state....",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9q30phe9mql50egkv1h1.png",
+    "date": "2026-12-28T02:56:27Z",
+    "tag": "#react",
+    "source": "Cathy Lai",
+    "extra": "♥ 22"
+   },
+   {
+    "title": "Stop Letting LLMs Generate HTML: Declarative GenUI with A2UI, ADK, and React",
+    "url": "https://dev.to/playfulprogramming/stop-letting-llms-generate-html-declarative-genui-with-a2ui-adk-and-react-5f1l",
+    "desc": "Hey folks,  How would you show the health of four services in a React application?  Probably with a...",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fblog.delpuppo.net%2Fimages%2Fcovers%2Fstop-letting-llms-generate-html.webp",
+    "date": "2026-12-29T06:13:54Z",
+    "tag": "#react",
+    "source": "Luca Del Puppo",
+    "extra": "♥ 18"
+   },
+   {
+    "title": "Bring Your Own Design System: Custom Catalogs and Bidirectional State in A2UI",
+    "url": "https://dev.to/playfulprogramming/bring-your-own-design-system-custom-catalogs-and-bidirectional-state-in-a2ui-33be",
+    "desc": "In the first article we built a dashboard using the components available in the Basic Catalog. Now...",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fblog.delpuppo.net%2Fimages%2Fcovers%2Fbring-your-own-design-system.webp",
+    "date": "2026-12-31T07:07:20Z",
+    "tag": "#react",
+    "source": "Luca Del Puppo",
+    "extra": "♥ 8"
+   },
+   {
+    "title": "TypeScript Lazy Evaluation With `infer extends`: The Pattern That Defers Heavy Union Computation",
+    "url": "https://dev.to/jsmanifest/typescript-lazy-evaluation-with-infer-extends-the-pattern-that-defers-heavy-union-computation-1l56",
+    "desc": "Learn how TypeScript's infer extends syntax defers expensive union computation in conditional types, keeps the compiler fast, and avoids the distributive traps that silently produce wrong types.",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Femzvxuokuqzdkmyrzfut.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fblog%2Fposts%2Ftypescript-infer-extends-lazy-union%2Fthumbnail.png",
+    "date": "2026-12-29T05:04:33Z",
+    "tag": "#react",
+    "source": "jsmanifest",
+    "extra": "♥ 0"
+   },
+   {
+    "title": "TypeScript `Error` Subclassing: Why `instanceof` Still Lies in Transpiled Code and the Fix That Actually Works",
+    "url": "https://dev.to/jsmanifest/typescript-error-subclassing-why-instanceof-still-lies-in-transpiled-code-and-the-fix-that-2dnp",
+    "desc": "Custom Error subclasses in TypeScript silently break instanceof checks when compiled to ES5. Learn exactly why the prototype chain snaps and the Object.setPrototypeOf fix that makes instanceof reliable again.",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Femzvxuokuqzdkmyrzfut.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fblog%2Fposts%2Ftypescript-error-subclassing-instanceof-fix%2Fthumbnail.png",
+    "date": "2026-12-29T05:04:32Z",
+    "tag": "#react",
+    "source": "jsmanifest",
+    "extra": "♥ 0"
+   },
+   {
+    "title": "I built the same error framework twice",
+    "url": "https://dev.to/anmshpndy/i-built-the-same-error-framework-twice-4819",
+    "desc": "In short: Put an error boundary around everything people see as a separate thing, and send every...",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frda1ojm3s0xq1o4o59l7.png",
+    "date": "2026-12-26T13:57:48Z",
+    "tag": "#react",
+    "source": "Animesh Pandey",
+    "extra": "♥ 2"
+   },
+   {
+    "title": "React in 2027: Start From Scratch the Right Way (+ Cheat Sheet)",
+    "url": "https://dev.to/parsajiravand/react-in-2027-start-from-scratch-the-right-way-cheat-sheet-30b7",
+    "desc": "React in 2027, set up properly: which starter to pick, what the compiler really does, the AGENTS.md rules your AI needs, five bets for the year, and a cheat sheet.",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fbestpractic.org%2Fmedia%2Fcovers%2Freact-in-2027.png",
+    "date": "2026-12-30T10:10:20Z",
+    "tag": "#react",
+    "source": "Parsa J",
+    "extra": "♥ 7"
+   },
+   {
+    "title": "Why We Kept the Playhead White in Timeline Studio’s Redesign",
+    "url": "https://dev.to/martindelophy/why-we-kept-the-playhead-white-in-timeline-studios-redesign-3bl5",
+    "desc": "We tried an orange playhead while redesigning Timeline Studio, our open-source browser video editor....",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frp7is86xhydt7mqxfpej.jpg",
+    "date": "2027-01-01T08:01:04Z",
+    "tag": "#react",
+    "source": "MartinDelophy",
+    "extra": "♥ 2"
+   },
+   {
+    "title": "Stop Fighting React Re-Renders: The State Colocation & Composition Playbook",
+    "url": "https://dev.to/startupcafe/stop-fighting-react-re-renders-the-state-colocation-composition-playbook-5eno",
+    "desc": "Why wrapping everything in React.memo() and useCallback() is a losing battle—and 4 architectural patterns that eliminate wasted re-renders cleanly.",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgist.githubusercontent.com%2FQuantumTechCoder%2F9c07e094db7b6ded4cd593173c23ee1c%2Fraw%2Freact_cover_4k_cinema.jpg",
+    "date": "2026-12-31T06:02:28Z",
+    "tag": "#react",
+    "source": "QuantumTechCoder",
+    "extra": "♥ 35"
+   }
+  ]
+ },
+ "repos": [
+  {
+   "title": "zhinea/tinydroid",
+   "url": "https://github.com/zhinea/tinydroid",
+   "desc": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+   "tag": "Rust",
+   "extra": "★ 5,654"
+  },
+  {
+   "title": "DeadInternetStudios/wet-pixels",
+   "url": "https://github.com/DeadInternetStudios/wet-pixels",
+   "desc": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+   "tag": "Python",
+   "extra": "★ 5,502"
+  },
+  {
+   "title": "NarYuki/Droidmony",
+   "url": "https://github.com/NarYuki/Droidmony",
+   "desc": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
+   "tag": "Kotlin",
+   "extra": "★ 3,701"
+  },
+  {
+   "title": "constantterm/gln",
+   "url": "https://github.com/constantterm/gln",
+   "desc": "",
+   "tag": "Lean",
+   "extra": "★ 3,163"
+  },
+  {
+   "title": "mino-minomushi/NatuPy",
+   "url": "https://github.com/mino-minomushi/NatuPy",
+   "desc": "自然な乳揺れを、科学する。Natural Breast Motion Physics in Python",
+   "tag": "Python",
+   "extra": "★ 2,700"
+  },
+  {
+   "title": "colombo-77/Trapman",
+   "url": "https://github.com/colombo-77/Trapman",
+   "desc": "Endless honeypot maze for AI attack agents",
+   "tag": "JavaScript",
+   "extra": "★ 2,653"
+  },
+  {
+   "title": "anomalyco/bleed",
+   "url": "https://github.com/anomalyco/bleed",
+   "desc": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
+   "tag": "",
+   "extra": "★ 2,237"
+  },
+  {
+   "title": "andrew-babo/gflow4ai",
+   "url": "https://github.com/andrew-babo/gflow4ai",
+   "desc": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+   "tag": "TypeScript",
+   "extra": "★ 2,180"
+  }
+ ]
+}
